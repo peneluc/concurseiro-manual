@@ -1,0 +1,38 @@
+title: Manual do Concurseiro TRT
+description: Guia completo para usar o app Concurseiro TRT — questões, simulados, flashcards, trilha de estudo e gamificação.
+locale: pt-BR
+lang: pt-BR
+
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+url: "https://peneluc.github.io"
+baseurl: "/concurseiro-manual"
+
+color_scheme: light
+search_enabled: true
+heading_anchors: true
+
+nav_sort: case_insensitive
+
+back_to_top: true
+back_to_top_text: "Voltar ao topo"
+
+footer_content: "Manual não-oficial do app Concurseiro TRT. Dúvidas ou sugestões sobre o app? Veja a página <a href=\"perguntas-frequentes\">Perguntas frequentes</a>."
+
+callouts:
+  nota:
+    title: Nota
+    color: blue
+  atencao:
+    title: Atenção
+    color: yellow
+  dica:
+    title: Dica
+    color: green
+
+kramdown:
+  syntax_highlighter_opts:
+    disable : true
